@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Notre restaurant</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h2>Desserts</h2>
+    <main class="main">
+        <div class="principale" id="principale"></div>
+        <aside class="sidebar">
+            <h2>Your Cart(<span id="cart-count">0</span>)</h2>
+            <div id="cart-items"></div>
+            <div id="cart-total" style="display:none;">
+                <p>Total : <strong id="total-price">0</strong> €</p>
+                <button id="btn-confirmer">Confirmer la commande</button>
+            </div>
+        </aside>
+    </main>
+    <div id="modal" style="display:none;">
+        <div class="modal-content">
+            <h2>Commande confirmée !</h2>
+            <div id="modal-items"></div>
+            <p>Total : <strong id="modal-total">0</strong> €</p>
+            <button id="btn-nouvelle-commande">Commencer une nouvelle commande</button>
+        </div>
+    </div>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "nom": "Waffle with Berries",
+    "categorie": "Desserts",
+    "prix": 6.50,
+    "image": "img1.jpg"
+  },
+  {
+    "id": 2,
+    "nom": "Vanilla Bean Crème Brûlée",
+    "categorie": "Desserts",
+    "prix": 7.00,
+    "image": "img2.jpg"
+  },
+  {
+    "id": 3,
+    "nom": "Macaron Mix of Five",
+    "categorie": "Desserts",
+    "prix": 8.00,
+    "image": "img3.jpg"
+  },
+  {
+    "id": 4,
+    "nom": "Classic Tiramisu",
+    "categorie": "Desserts",
+    "prix": 5.50,
+    "image": "img4.jpg"
+  },
+  {
+    "id": 5,
+    "nom": "Pistachio Baklava",
+    "categorie": "Desserts",
+    "prix": 4.00,
+    "image": "img5.jpg"
+  },
+  {
+    "id": 6,
+    "nom": "Lemon Meringue Pie",
+    "categorie": "Desserts",
+    "prix": 5.00,
+    "image": "img6.jpg"
+  },
+  {
+    "id": 7,
+    "nom": "Red Velvet Cake",
+    "categorie": "Desserts",
+    "prix": 4.50,
+    "image": "img7.jpg"
+  },
+  {
+    "id": 8,
+    "nom": "Salted Caramel Brownie",
+    "categorie": "Desserts",
+    "prix": 5.50,
+    "image": "img8.jpg"
+  },
+  {
+    "id": 9,
+    "nom": "Vanilla Panna Cotta",
+    "categorie": "Desserts",
+    "prix": 6.50,
+    "image": "img9.jpg"
+  }
+]
